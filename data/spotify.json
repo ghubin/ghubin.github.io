@@ -1,157 +1,157 @@
 {
-  "week": "2026-11-16/2026-11-23",
+  "week": "2026-11-23/2026-11-30",
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Les Prisons De Nantes",
-      "artist": "Tri Yann",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2730d47cdadecdbe743740a4673",
+      "name": "SOÑAR",
+      "artist": "eargasm god",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273ce1a32852c0488f1fe48fe30",
       "plays": 2
     },
     {
       "rank": 2,
-      "name": "Riverside",
-      "artist": "Agnes Obel",
-      "cover": "https://i.scdn.co/image/ab67616d0000b273ae70ffe7505b2a4f45372cb5",
-      "plays": 1
+      "name": "Legacy",
+      "artist": "Sara Landry",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273b403bc20818cc719b44b60d0",
+      "plays": 2
     },
     {
       "rank": 3,
-      "name": "Nautilus (feat. Kaaris)",
-      "artist": "Alkpote",
-      "cover": "https://i.scdn.co/image/ab67616d0000b273bdb8ee278337a019c62ddda2",
+      "name": "Highway to Hell",
+      "artist": "AC/DC",
+      "cover": "https://i.scdn.co/image/ab67616d0000b27343058ea096fa35ac33c43587",
       "plays": 1
     },
     {
       "rank": 4,
-      "name": "Goud",
-      "artist": "Bazart",
-      "cover": "https://i.scdn.co/image/ab67616d0000b273202dc424cc19e2313c95b0f9",
+      "name": "A Horse With No Name",
+      "artist": "America",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273cc2ef2810c85fde8ec60cbc4",
       "plays": 1
     },
     {
       "rank": 5,
-      "name": "More Than a Feeling",
-      "artist": "Boston",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2738c1fadcc997a65384f34d694",
+      "name": "This Is the Life",
+      "artist": "Amy Macdonald",
+      "cover": "https://i.scdn.co/image/ab67616d0000b2737f54e2d73b0a4609e7703d43",
       "plays": 1
     },
     {
       "rank": 6,
-      "name": "Fortunate Son",
-      "artist": "Creedence Clearwater Revival",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2735b18abb5facf12c82192bda7",
+      "name": "What You Want",
+      "artist": "Angèle",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273dead0548b222459aa1a27ef9",
       "plays": 1
     },
     {
       "rank": 7,
-      "name": "Around the World",
-      "artist": "Daft Punk",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2738ac778cc7d88779f74d33311",
+      "name": "Twin Peaks Theme - Instrumental",
+      "artist": "Angelo Badalamenti",
+      "cover": "https://i.scdn.co/image/ab67616d0000b2730fe62e9afb4ae8f52a241d33",
       "plays": 1
     },
     {
       "rank": 8,
-      "name": "S.O.S. d'un terrien en détresse - Remasterisé en 2009",
-      "artist": "Daniel Balavoine",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2732f5b249add2cebf2923f8c16",
+      "name": "Influenceur",
+      "artist": "Ascendant Vierge",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273f0b7c200a5ddbfc41171ce52",
       "plays": 1
     },
     {
       "rank": 9,
-      "name": "Voyage voyage",
-      "artist": "Desireless",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2738f5813c842cb115f3cf1fecd",
+      "name": "Tokyo Calling",
+      "artist": "ATARASHII GAKKO!",
+      "cover": "https://i.scdn.co/image/ab67616d0000b2739e1fce3a6ca07216884d0937",
       "plays": 1
     },
     {
       "rank": 10,
-      "name": "Sacoche",
-      "artist": "Dinos",
-      "cover": "https://i.scdn.co/image/ab67616d0000b27378ce472bebf495f7a532f4a9",
+      "name": "Sk8er Boi",
+      "artist": "Avril Lavigne",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273f7ec724fbf97a30869d06240",
       "plays": 1
     }
   ],
   "top_artists": [
     {
       "rank": 1,
-      "name": "Pierre Rapsat",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b5a1ffb548f02bb1b0794d7c",
-      "plays": 8
+      "name": "Ludwig Göransson",
+      "image": "https://i.scdn.co/image/ab6772690000c46ce21cc6b5cc9143179fdac34e",
+      "plays": 5
     },
     {
       "rank": 2,
-      "name": "Linkin Park",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb527d95dabbe8b8b527e8136f",
-      "plays": 2
+      "name": "eargasm god",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb28c68a7dbd00250ff707f42c",
+      "plays": 3
     },
     {
       "rank": 3,
-      "name": "Tri Yann",
-      "image": "https://i.scdn.co/image/dcc58d2be26dbae722973bfe7024858afdc03df4",
+      "name": "Feldup",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb32e98560afdcab787b147bbb",
       "plays": 2
     },
     {
       "rank": 4,
-      "name": "Agnes Obel",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebcf9882b955077831d1d36345",
-      "plays": 1
+      "name": "Ramin Djawadi",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb91e7dd670bc7d3ec7d1cbc6f",
+      "plays": 2
     },
     {
       "rank": 5,
-      "name": "Alkpote",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb2d14e35f8f24c9a3fbb37c46",
-      "plays": 1
+      "name": "Sara Landry",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb2e6bc793086fcd6e5cb0e50d",
+      "plays": 2
     }
   ],
   "top_albums": [
     {
       "rank": 1,
-      "name": "Dazibao",
-      "artist": "Pierre Rapsat",
-      "cover": "https://i.scdn.co/image/ab67616d0000b273b5a1ffb548f02bb1b0794d7c",
-      "plays": 3
+      "name": "The Odyssey (Original Motion Picture Soundtrack)",
+      "artist": "Ludwig Göransson",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273bf5606605d62f131a62ec5b2",
+      "plays": 5
     },
     {
       "rank": 2,
-      "name": "Lâchez les fauves (Édition remasterisée)",
-      "artist": "Pierre Rapsat",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2737b42acbc8981351b65e35d55",
+      "name": "SOÑAR",
+      "artist": "eargasm god",
+      "cover": "https://i.scdn.co/image/ab67616d0000b273ce1a32852c0488f1fe48fe30",
       "plays": 2
     },
     {
       "rank": 3,
-      "name": "Le Meilleur De Tri Yann",
-      "artist": "Tri Yann",
-      "cover": "https://i.scdn.co/image/ab67616d0000b2730d47cdadecdbe743740a4673",
+      "name": "Towards Happiness",
+      "artist": "Feldup",
+      "cover": "https://i.scdn.co/image/ab67616d0000b2734db1e24f6f18d1dac16184e6",
       "plays": 2
     }
   ],
   "top_genres": [
     {
       "rank": 1,
-      "name": "french",
-      "plays": 18
+      "name": "electronic",
+      "plays": 14
     },
     {
       "rank": 2,
-      "name": "rock",
-      "plays": 15
+      "name": "ambient",
+      "plays": 11
     },
     {
       "rank": 3,
-      "name": "singer-songwriter",
-      "plays": 13
+      "name": "instrumental",
+      "plays": 10
     },
     {
       "rank": 4,
-      "name": "chanson francaise",
-      "plays": 12
+      "name": "composer",
+      "plays": 9
     },
     {
       "rank": 5,
-      "name": "All",
-      "plays": 11
+      "name": "Soundtrack",
+      "plays": 9
     }
   ]
 }
